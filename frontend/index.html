@@ -2437,7 +2437,7 @@ function toggleTheme() {
 
 
 // ===== VITAPRO BACKEND INTEGRATION (keeps original frontend UI) =====
-const VITAPRO_API_BASE = 'http://127.0.0.1:8000';
+const VITAPRO_API_BASE = 'https://vitapro-ai-health-production.up.railway.app';
 
 function vitaToken() { return localStorage.getItem('vitapro_token') || ''; }
 function vitaSetToken(token) { localStorage.setItem('vitapro_token', token); }
